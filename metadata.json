@@ -1,0 +1,6 @@
+{
+  "name": "Scenario-X",
+  "description": "AI Financial Stress Tester, Expense Manager & Investment Reminder",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
